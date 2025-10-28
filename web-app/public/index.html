@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto</title>
+    <link rel="stylesheet" href="../src/assets/index.scss">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body class="app-body">
+    <header class="app-header">
+        <h1 class="app-title">Projeto</h1>
+        <nav>
+            <ul class="app-main-nav-menu">
+                <li class="main-menu-item">Menu1</li>
+                <li class="main-menu-item">Menu2</li>
+                <li class="main-menu-item">Menu3</li>
+                <li class="main-menu-item">Menu4</li>
+            </ul>
+            <p>
+                <img class="user-icon header-icon-user" src="android-chrome-192x192.png" alt="User Icon">
+                <!--Usuário do aplicativo, para permitir buscar os editar/vizualizar/tabelas/bancos-->
+                <span class="user-name-app"><strong>User</strong></span>
+                <button class="button login-button">Login</button>
+                <button class="button sign-up-button">Sign Up</button>
+            </p>
+        </nav>
+    </header>
+    <main>
+    <section class="database-box divisory-section">
+        <ul class="database-selection">
+            <li>Lista de bancos de dados disponiveis</li>
+            <li>Dados técnicos sobre cada banco, como espaço ocupado</li>
+        </ul>
+        <ul class="database-list">
+            <li>
+                Banco1 - Espaço ocupado: XX GB
+            </li>
+            <!--Lista de bancos de dados nos serviços locais/redes detectadas-->
+        </ul>
+        <!--
+        Após seleção do banco, login do usuário do banco de dados
+        Após login, acesso ao banco de dados
+        Estrutura de dados do banco selecionado
+        -->
+        </section>
+        <article class="database-tables divisory-section">
+            <!--Acesso ao banco de dados selecionado-->
+            <!--Exibição da estrutura crua de dados do banco selecionado
+            Permitir ações de CRUD (Create, Read, Update, Delete) nas tabelas do banco-->
+                <h2 class="database-tables">Tabelas</h2>
+                    <div class="tables-list">
+                        <ul class="table-items">
+                            <!-- Listagem dinâmica das tabelas do banco selecionado -->
+                            <li>Tabela 1</li>
+                            <li>Tabela 2</li>
+                            <li>Tabela 3</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <button class="button-add-new-table">Adicionar Nova Tabela</button>
+                        <button class="button-delete-table">Deletar tabela</button>
+                    </div>
+                    <div>
+                        <button class="button-functions">Funções</button>
+                            <nav class="table-actions-menu">
+                                <ul class="table-actions-list">
+                                    <!--Ações para  realizar dentro de uma tabela existente-->
+                                    <li class="button-edit-table-data">Editar</li>
+                                    <li class="button-add-table-data">Adicionar</li>
+                                    <li class="button-remove-table-data">Remover</li>
+                                </ul>
+                            </nav>
+                    </div>
+            </nav>
+
+        </article>
+        <article class="report-tools">
+            <h2>Ferramentas para consultas e relatórios</h2>
+            <nav class="report-tools-nav">
+                <ul class="list-nav-tools">
+                    <li class="report-tools-item"><button class="button-report">Gerar Relatórios</button></li>
+                    <li class="report-tools-item"><button class="button-query">Executar Consultas</button></li>
+                    <li class="report-tools-item"><button class="button-chart">Gerar Gráficos</button></li>
+                </ul>
+            </nav>
+        </article>
+        <aside class="aside-report-default-edit-tools">
+            <h2 class="edit-text-header">Edição de formato de relatórios emitidos</h2>
+            <a class="edit-link" href="#">Encaminhar para o editor</a>
+            <!--
+            Imagens dinamicas para cada relatorio existente e salvo em memoria
+            <div class="edit-preview">
+            -->
+            <p class="edit-preview-text">Preview dos ultimos 3 relatorios editados</p>
+            <div>
+                <ul>
+                    <li class="report-preview-1">Relatório 1 - Data</li>
+                    <li class="report-preview-2">Relatório 2 - Data</li>
+                    <li class="report-preview-3">Relatório 3 - Data</li>
+                </ul>
+            </div>
+            <div>
+                <nav class="dropbox-reports-selection">Dropbox de relatorios existentes</nav>
+                <button class="button-edit-report">Editar</button>
+                <button class="button-delete-report">Excluir</button>
+                <button class="button-new-report">Novo</button>
+            </div>
+        </aside>
+    </main>
+</body>
+</html>
