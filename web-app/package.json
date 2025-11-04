@@ -1,0 +1,14 @@
+{
+  "name": "web-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build:css": "sass src/assets/scss:index.scss:dist/styles.css --no-source-map",
+    "watch:css": "sass --watch src/assets/scss:index.scss:dist/styles.css",
+    "build:js": "echo \"(adiciona aqui o build do teu bundler, ex. webpack/parcel)\"",
+    "build": "npm run build:css && npm run build:js"
+  },
+  "devDependencies": {
+    "sass": "^1.0.0"
+  }
+}

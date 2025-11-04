@@ -1,0 +1,71 @@
+$primary-font: arial, sans-serif;
+$secondary-font: 'Times New Roman', serif;
+
+$base-font-size: 12px;
+$heading-font-size: 18px;
+$subheading-font-size: 14px;
+
+$color1: #003840;
+$color2: #005A5B;
+$color3: #007369;
+$color4: #008C72;
+$color5: #02A676;
+$white: #FFFFFF;
+$black: #000000;
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+main {
+    display: grid;
+    margin: 0;
+    padding: 0;
+
+
+}
+
+header {
+    font: $heading-font-size $primary-font;
+    position: sticky;
+    top: 0;
+    left: 0;
+    right: 0;
+    width: 100vw;
+    height: 10vh;
+    color: $white;
+    background-color: $color1;
+}
+
+body  {
+    font: $base-font-size $primary-font;
+    margin: 0;
+    padding: 0;
+    color: $white;
+    background-color: $color2;
+}
+
+#Navigation-Menu {
+    font: $subheading-font-size $primary-font;
+    margin: 0;
+    padding: 0;
+    color: $white;
+    background-color: $color3;
+}
+
+#App-title {
+    font: $heading-font-size $primary-font;
+    margin: 0;
+    padding: 0;
+    color: $white;
+    background-color: $color4;
+}

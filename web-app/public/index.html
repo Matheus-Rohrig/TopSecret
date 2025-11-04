@@ -4,26 +4,27 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projeto</title>
-    <link rel="stylesheet" href="../src/assets/index.scss">
+    <link rel="stylesheet" href="../src/assets/styles/index.css">
     <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap" rel="stylesheet">
 </head>
 <body class="app-body">
     <header class="app-header">
-        <h1 class="app-title">Projeto</h1>
-        <nav>
-            <ul class="app-main-nav-menu">
-                <li class="main-menu-item">Menu1</li>
-                <li class="main-menu-item">Menu2</li>
-                <li class="main-menu-item">Menu3</li>
-                <li class="main-menu-item">Menu4</li>
-            </ul>
-            <p>
+        <h1 class="app-title">Mat Ind.</h1>
+        <nav aria-label="Navigation-Menu">
+            <div class="main-menu">
+                <button type="button" class="main-menu-item">Menu1</button>
+                <button type="button" class="main-menu-item">Menu2</button>
+                <button type="button" class="main-menu-item">Menu3</button>
+                <button type="button" class="main-menu-item">Menu4</button>
+            </div>
+            <div class="login-menu">
                 <img class="user-icon header-icon-user" src="android-chrome-192x192.png" alt="User Icon">
                 <!--Usuário do aplicativo, para permitir buscar os editar/vizualizar/tabelas/bancos-->
                 <span class="user-name-app"><strong>User</strong></span>
-                <button class="button login-button">Login</button>
-                <button class="button sign-up-button">Sign Up</button>
-            </p>
+                <button type="button" class="button login-button">Login</button>
+                <button type="button" class="button sign-up-button">Sign Up</button>
+            </div>
         </nav>
     </header>
     <main>
@@ -48,40 +49,38 @@
             <!--Acesso ao banco de dados selecionado-->
             <!--Exibição da estrutura crua de dados do banco selecionado
             Permitir ações de CRUD (Create, Read, Update, Delete) nas tabelas do banco-->
-                <h2 class="database-tables">Tabelas</h2>
-                    <div class="tables-list">
-                        <ul class="table-items">
-                            <!-- Listagem dinâmica das tabelas do banco selecionado -->
-                            <li>Tabela 1</li>
-                            <li>Tabela 2</li>
-                            <li>Tabela 3</li>
+            <h2 class="database-tables">Tabelas</h2>
+            <div class="tables-list">
+                <ul class="table-items">
+                    <!-- Listagem dinâmica das tabelas do banco selecionado -->
+                    <li>Tabela 1</li>
+                    <li>Tabela 2</li>
+                    <li>Tabela 3</li>
+                </ul>
+            </div>
+            <div>
+                <button type="button" class="button-add-new-table">Adicionar Nova Tabela</button>
+                <button type="button" class="button-delete-table">Deletar tabela</button>
+            </div>
+            <div>
+                <button type="button" class="button-functions">Funções</button>
+                    <nav aria-label="Table Actions Menu" class="table-actions-menu">
+                        <ul class="table-actions-list">
+                            <!--Ações para  realizar dentro de uma tabela existente-->
+                            <li class="button-edit-table-data">Editar</li>
+                            <li class="button-add-table-data">Adicionar</li>
+                            <li class="button-remove-table-data">Remover</li>
                         </ul>
-                    </div>
-                    <div>
-                        <button class="button-add-new-table">Adicionar Nova Tabela</button>
-                        <button class="button-delete-table">Deletar tabela</button>
-                    </div>
-                    <div>
-                        <button class="button-functions">Funções</button>
-                            <nav class="table-actions-menu">
-                                <ul class="table-actions-list">
-                                    <!--Ações para  realizar dentro de uma tabela existente-->
-                                    <li class="button-edit-table-data">Editar</li>
-                                    <li class="button-add-table-data">Adicionar</li>
-                                    <li class="button-remove-table-data">Remover</li>
-                                </ul>
-                            </nav>
-                    </div>
-            </nav>
-
+                    </nav>
+            </div>
         </article>
         <article class="report-tools">
             <h2>Ferramentas para consultas e relatórios</h2>
-            <nav class="report-tools-nav">
+            <nav class="report-tools-nav" aria-label="Report Tools Navigation">
                 <ul class="list-nav-tools">
-                    <li class="report-tools-item"><button class="button-report">Gerar Relatórios</button></li>
-                    <li class="report-tools-item"><button class="button-query">Executar Consultas</button></li>
-                    <li class="report-tools-item"><button class="button-chart">Gerar Gráficos</button></li>
+                    <li class="report-tools-item"><button type="button" class="button-report">Gerar Relatórios</button></li>
+                    <li class="report-tools-item"><button type="button" class="button-query">Executar Consultas</button></li>
+                    <li class="report-tools-item"><button type="button" class="button-chart">Gerar Gráficos</button></li>
                 </ul>
             </nav>
         </article>
@@ -101,10 +100,10 @@
                 </ul>
             </div>
             <div>
-                <nav class="dropbox-reports-selection">Dropbox de relatorios existentes</nav>
-                <button class="button-edit-report">Editar</button>
-                <button class="button-delete-report">Excluir</button>
-                <button class="button-new-report">Novo</button>
+                <nav aria-label="Existing Reports Dropbox" class="dropbox-reports-selection">Dropbox de relatorios existentes</nav>
+                <button type="button" class="button-edit-report">Editar</button>
+                <button type="button" class="button-delete-report">Excluir</button>
+                <button type="button" class="button-new-report">Novo</button>
             </div>
         </aside>
     </main>
